@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+scikit-learn==1.4.2
+numpy<2
+pandas<3
+joblib
+xgboost==2.1.4

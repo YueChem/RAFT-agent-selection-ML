@@ -1,0 +1,29 @@
+{
+  "description": "One-time StandardScaler cache for the four frozen stacking models.",
+  "source_databases": {
+    "r": "r_database.csv",
+    "z": "z_database.csv"
+  },
+  "dropped_training_rows": {
+    "r": [
+      142,
+      145,
+      167
+    ],
+    "z": [
+      147,
+      148,
+      149,
+      123,
+      124,
+      125,
+      128
+    ]
+  },
+  "feature_counts": {
+    "r_y1": 52,
+    "r_y2": 48,
+    "z_y1": 26,
+    "z_y2": 12
+  }
+}

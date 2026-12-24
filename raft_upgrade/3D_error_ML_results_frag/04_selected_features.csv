@@ -1,0 +1,15 @@
+﻿feature,feature_type,feature_group,parent_1,parent_2,LASSO_coefficient_standardized_y,selection_source
+MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum,main,Z,,,-0.0,Added_by_hierarchy
+MAIN::R_HBD_OH,main,R,,,-0.0,Added_by_hierarchy
+INT_ZR::Z_series_delta_DFT_Mulliken_q_hetero_sum__x__R_HBD_OH,interaction,Z-R,MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum,MAIN::R_HBD_OH,-0.28422222668996305,LASSO_selected_interaction
+MAIN::M_DFT_spin_hetero_abs_fraction,main,M,,,0.0,Added_by_hierarchy
+MAIN::Z_series_delta_DFT_dipole_D,main,Z,,,-0.03535004159791334,Added_by_hierarchy
+INT_MZ::M_DFT_spin_hetero_abs_fraction__x__Z_series_delta_DFT_dipole_D,interaction,M-Z,MAIN::M_DFT_spin_hetero_abs_fraction,MAIN::Z_series_delta_DFT_dipole_D,-0.2247539857064,LASSO_selected_interaction
+MAIN::M_DFT_SOMO_alpha_eV,main,M,,,-0.0,Added_by_hierarchy
+MAIN::Z_MW,main,Z,,,-0.0,Added_by_hierarchy
+INT_MZ::M_DFT_SOMO_alpha_eV__x__Z_MW,interaction,M-Z,MAIN::M_DFT_SOMO_alpha_eV,MAIN::Z_MW,-0.14426188976150103,LASSO_selected_interaction
+MAIN::M_DFT_dipole_D,main,M,,,-0.0,Added_by_hierarchy
+INT_MZ::M_DFT_dipole_D__x__Z_series_delta_DFT_Mulliken_q_hetero_sum,interaction,M-Z,MAIN::M_DFT_dipole_D,MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum,0.12606426734851608,LASSO_selected_interaction
+MAIN::Z_series_delta_LOG_alpha_iso_optfreq_Bohr3,main,Z,,,-0.0,Added_by_hierarchy
+MAIN::R_series_delta_DFT_HOMO_alpha_eV,main,R,,,-0.0,Added_by_hierarchy
+INT_ZR::Z_series_delta_LOG_alpha_iso_optfreq_Bohr3__x__R_series_delta_DFT_HOMO_alpha_eV,interaction,Z-R,MAIN::Z_series_delta_LOG_alpha_iso_optfreq_Bohr3,MAIN::R_series_delta_DFT_HOMO_alpha_eV,0.09639755128258538,LASSO_selected_interaction

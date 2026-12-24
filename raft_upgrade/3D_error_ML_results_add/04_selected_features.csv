@@ -1,0 +1,16 @@
+﻿feature,feature_type,feature_group,parent_1,parent_2,LASSO_coefficient_standardized_y,selection_source
+MAIN::R_HBA_nitrile_N,main,R,,,0.27941103116629373,LASSO_selected
+MAIN::R_MW,main,R,,,0.1751528128770784,LASSO_selected
+MAIN::Z_series_delta_DFT_dipole_D,main,Z,,,-0.0,Added_by_hierarchy
+MAIN::R_series_delta_DFT_dipole_D,main,R,,,0.0,Added_by_hierarchy
+INT_ZR::Z_series_delta_DFT_dipole_D__x__R_series_delta_DFT_dipole_D,interaction,Z-R,MAIN::Z_series_delta_DFT_dipole_D,MAIN::R_series_delta_DFT_dipole_D,0.1597501973683602,LASSO_selected_interaction
+MAIN::M_HBA_ether_O,main,M,,,0.0,Added_by_hierarchy
+INT_MR::M_HBA_ether_O__x__R_MW,interaction,M-R,MAIN::M_HBA_ether_O,MAIN::R_MW,-0.10695207837212031,LASSO_selected_interaction
+MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum,main,Z,,,0.0,Added_by_hierarchy
+INT_ZR::Z_series_delta_DFT_Mulliken_q_hetero_sum__x__R_MW,interaction,Z-R,MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum,MAIN::R_MW,0.10508756305371209,LASSO_selected_interaction
+MAIN::Z_AromaticRings,main,Z,,,-0.10309109233614999,LASSO_selected
+MAIN::M_HBD_activated_CH,main,M,,,0.07451704921293917,LASSO_selected
+MAIN::R_MolLogP,main,R,,,0.06834534689055118,LASSO_selected
+MAIN::Z_series_delta_DFT_HOMO_alpha_eV,main,Z,,,0.0,Added_by_hierarchy
+MAIN::R_TPSA,main,R,,,0.0,Added_by_hierarchy
+INT_ZR::Z_series_delta_DFT_HOMO_alpha_eV__x__R_TPSA,interaction,Z-R,MAIN::Z_series_delta_DFT_HOMO_alpha_eV,MAIN::R_TPSA,-0.0617360593622148,LASSO_selected_interaction

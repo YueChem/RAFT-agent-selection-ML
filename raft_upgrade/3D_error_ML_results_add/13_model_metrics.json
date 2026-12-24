@@ -1,0 +1,23 @@
+{
+  "train": {
+    "n": 96,
+    "R2": 0.6451815525244627,
+    "MAE": 0.7791561132523018,
+    "RMSE": 0.9571345674748076
+  },
+  "test": {
+    "n": 24,
+    "R2": 0.46996681716447286,
+    "MAE": 0.8384534026208149,
+    "RMSE": 1.0510938065607407
+  },
+  "n_total": 120,
+  "n_train": 96,
+  "n_test": 24,
+  "best_lasso_alpha": 0.1110108540727275,
+  "n_selected_terms_excluding_intercept": 15,
+  "n_selected_interactions": 4,
+  "OLS_condition_number": 6.39999343548264,
+  "OLS_df_resid": 80.0,
+  "validation_note": "Random holdout only; not grouped extrapolation validation."
+}

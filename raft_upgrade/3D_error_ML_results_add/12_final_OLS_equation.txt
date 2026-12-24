@@ -1,0 +1,34 @@
+Final hierarchical OLS equation
+========================================
+Best LASSO alpha (training-set inner CV): 0.1110108541
+Intercept: 3.31028689466
+
+target_hat = 3.31028689466
+    + 0.353071907234 * TERM[MAIN::R_HBA_nitrile_N]
+    + 0.00737130247255 * TERM[MAIN::R_MW]
+    + 0.0745923361371 * TERM[MAIN::Z_series_delta_DFT_dipole_D]
+    - 0.0133454579757 * TERM[MAIN::R_series_delta_DFT_dipole_D]
+    + 0.415682931922 * TERM[INT_ZR::Z_series_delta_DFT_dipole_D__x__R_series_delta_DFT_dipole_D]
+    - 0.146742954252 * TERM[MAIN::M_HBA_ether_O]
+    - 0.486598536187 * TERM[INT_MR::M_HBA_ether_O__x__R_MW]
+    + 0.113386881567 * TERM[MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum]
+    + 0.367290258529 * TERM[INT_ZR::Z_series_delta_DFT_Mulliken_q_hetero_sum__x__R_MW]
+    - 0.33546672323 * TERM[MAIN::Z_AromaticRings]
+    + 0.401745801297 * TERM[MAIN::M_HBD_activated_CH]
+    + 0.921845449426 * TERM[MAIN::R_MolLogP]
+    + 0.163974724953 * TERM[MAIN::Z_series_delta_DFT_HOMO_alpha_eV]
+    + 0.790540259564 * TERM[MAIN::R_TPSA]
+    - 0.255425947166 * TERM[INT_ZR::Z_series_delta_DFT_HOMO_alpha_eV__x__R_TPSA]
+
+TERM construction:
+1) Impute raw descriptors using medians from the training partition.
+2) Standardize raw descriptors using training-partition means/scales.
+3) Main term = standardized raw descriptor.
+4) M-R term = standardized M descriptor multiplied by standardized R descriptor.
+5) M-Z term = standardized M descriptor multiplied by standardized Z descriptor.
+6) Z-R term = standardized Z descriptor multiplied by standardized R descriptor.
+7) Standardize each candidate term using its training-partition term mean/scale.
+See 06_final_model_scaling_parameters.csv for exact values.
+
+Hierarchy: both parent main effects are retained for each selected interaction.
+Caution: OLS p-values after LASSO selection are exploratory post-selection values.

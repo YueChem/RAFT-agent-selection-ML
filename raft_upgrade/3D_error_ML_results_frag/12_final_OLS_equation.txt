@@ -1,0 +1,33 @@
+Final hierarchical OLS equation
+========================================
+Best LASSO alpha (training-set inner CV): 0.1404862164
+Intercept: 0.0738667675105
+
+target_hat = 0.0738667675105
+    - 0.360913704808 * TERM[MAIN::Z_series_delta_DFT_Mulliken_q_hetero_sum]
+    - 0.203132843011 * TERM[MAIN::R_HBD_OH]
+    - 0.745323901625 * TERM[INT_ZR::Z_series_delta_DFT_Mulliken_q_hetero_sum__x__R_HBD_OH]
+    + 0.265008875735 * TERM[MAIN::M_DFT_spin_hetero_abs_fraction]
+    - 0.223398140879 * TERM[MAIN::Z_series_delta_DFT_dipole_D]
+    - 0.507879385501 * TERM[INT_MZ::M_DFT_spin_hetero_abs_fraction__x__Z_series_delta_DFT_dipole_D]
+    - 0.0147442307647 * TERM[MAIN::M_DFT_SOMO_alpha_eV]
+    - 0.387915749393 * TERM[MAIN::Z_MW]
+    - 0.350861260647 * TERM[INT_MZ::M_DFT_SOMO_alpha_eV__x__Z_MW]
+    - 0.160669108272 * TERM[MAIN::M_DFT_dipole_D]
+    + 0.385299637921 * TERM[INT_MZ::M_DFT_dipole_D__x__Z_series_delta_DFT_Mulliken_q_hetero_sum]
+    + 0.253351705419 * TERM[MAIN::Z_series_delta_LOG_alpha_iso_optfreq_Bohr3]
+    - 0.0412615844187 * TERM[MAIN::R_series_delta_DFT_HOMO_alpha_eV]
+    + 0.356713153464 * TERM[INT_ZR::Z_series_delta_LOG_alpha_iso_optfreq_Bohr3__x__R_series_delta_DFT_HOMO_alpha_eV]
+
+TERM construction:
+1) Impute raw descriptors using medians from the training partition.
+2) Standardize raw descriptors using training-partition means/scales.
+3) Main term = standardized raw descriptor.
+4) M-R term = standardized M descriptor multiplied by standardized R descriptor.
+5) M-Z term = standardized M descriptor multiplied by standardized Z descriptor.
+6) Z-R term = standardized Z descriptor multiplied by standardized R descriptor.
+7) Standardize each candidate term using its training-partition term mean/scale.
+See 06_final_model_scaling_parameters.csv for exact values.
+
+Hierarchy: both parent main effects are retained for each selected interaction.
+Caution: OLS p-values after LASSO selection are exploratory post-selection values.
