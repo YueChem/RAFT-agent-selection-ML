@@ -26,21 +26,10 @@ and all transtation structures,
 considered in the data-driven screening and optimization workflow.
 
 
-#### 3. Machine learning and validation (3-machine-learning/)
+#### 3. RAFT selection app
+https://raft-agent-selection-ml-jxjbbzaktxeatobagjdhug.streamlit.app
 
-This directory contains all scripts, data, and trained models related to machine learning model development and validation, including:
 
-descriptor preprocessing (data cleaning, normalization and feature scaling),
-
-feature analysis and feature selection,
-
-hyperparameter optimization and model training,
-
-multi-objective learning and stacking strategies,
-
-trained optimal machine learning models saved as .pkl files, and
-
-internal cross-validation and external validation workflows, including performance evaluation and statistical analysis.
 
 
 ### Summary of provided contents
