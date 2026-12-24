@@ -260,8 +260,8 @@ if page=='Prediction':
         return options.index(fallback) if fallback in options else 0
     a,b,c=st.columns(3)
     m=a.selectbox('Monomer',mon,index=preferred(mon,'1m'))
-    r=b.selectbox('R-group',r_options,index=preferred(r_options,'z07-r24'))
-    z=c.selectbox('Z-group',z_options,index=preferred(z_options,'zp26-r01'))
+    r=b.selectbox('R-group',r_options,index=preferred(r_options,'z07-r01'))
+    z=c.selectbox('Z-group',z_options,index=preferred(z_options,'z07-r01'))
     MONOMER_SMILES = {
         'M1': 'C[CH]c1ccccc1',
         'M2': 'C[CH]C(=O)OC',
