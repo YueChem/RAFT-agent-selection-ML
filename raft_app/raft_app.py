@@ -247,11 +247,11 @@ def predict(m,r,z):
 
 if page=='Prediction':
     # Display the structure overview on the home page.
-    structure_image = Path(__file__).resolve().with_name('structrues.png')
+    structure_image = Path(__file__).resolve().with_name('structrues.svg')
     if structure_image.is_file():
         st.image(str(structure_image), use_container_width=True)
     else:
-        st.warning('Structure image not found: structrues.png')
+        st.warning('Structure image not found: structrues.svg')
 
     if not mon or not r_options or not z_options:
         st.error('No eligible samples. Check descriptor tables.'); st.stop()
