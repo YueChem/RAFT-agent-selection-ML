@@ -302,7 +302,7 @@ if page=='Prediction':
                 rows=[]
                 for label,value in base.items():
                     delta=corrections[label]['result']['prediction'] if label in corrections else 0.0
-                    rows.append({'Target':label,'Stacking':value,'Correction':delta,'Final':value+delta})
+                    rows.append({'Target':label,'Stacking':value,'Correction':delta,'Final':value-delta})
                 st.session_state.combined_result=(m,r,z,ms,stem,rows,corrections)
                 try:
                     save_history(m,r,z,rows)
